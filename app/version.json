@@ -1,6 +1,6 @@
 {
-  "versionCode": 22,
-  "versionName": "1.8.7",
+  "versionCode": 23,
+  "versionName": "1.8.8",
   "url": "https://ahmadhamdyemam.github.io/khotab/app/taj-alwaqar-latest.apk",
-  "notes": "إصلاح تبويب الاختبارات الذي لم يكن يفتح في ١٫٨٦."
+  "notes": "تكبير وتصغير ورقة الاختبار داخل التطبيق، مع حفظ آخر حجم اختاره المستخدم."
 }
