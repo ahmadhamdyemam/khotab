@@ -1,6 +1,6 @@
 {
-  "versionCode": 23,
-  "versionName": "1.8.8",
+  "versionCode": 24,
+  "versionName": "1.8.9",
   "url": "https://ahmadhamdyemam.github.io/khotab/app/taj-alwaqar-latest.apk",
-  "notes": "تكبير وتصغير ورقة الاختبار داخل التطبيق، مع حفظ آخر حجم اختاره المستخدم."
+  "notes": "هوامش أقل ومتساوية وخط أكبر على نفس الورقة، مع الحفاظ على تكبير العرض."
 }
