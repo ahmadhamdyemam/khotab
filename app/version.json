@@ -1,6 +1,6 @@
 {
-  "versionCode": 25,
-  "versionName": "1.9.0",
+  "versionCode": 26,
+  "versionName": "1.9.1",
   "url": "https://ahmadhamdyemam.github.io/khotab/app/taj-alwaqar-latest.apk",
-  "notes": "خط أكبر يملأ الورقة: سقف التكبير التلقائي بقى ٢٤ نقطة بدل ١٥٫٤، وعدد الصفحات زي ما هو."
+  "notes": "الورقة بقت تتملي: توزيع الأسئلة على ارتفاع الصفحة، وخانات إجابة أطول، وخط أكبر."
 }
